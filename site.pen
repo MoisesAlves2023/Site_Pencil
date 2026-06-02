@@ -1,0 +1,3765 @@
+{
+  "version": "2.13",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Home",
+      "clip": true,
+      "width": 1440,
+      "fill": "#ffffff",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "PJg3E",
+          "name": "HeroBanner",
+          "clip": true,
+          "width": "fill_container",
+          "height": 780,
+          "fill": "#0e0804",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "x1IeIi",
+              "name": "Hero Image",
+              "fill": [
+                {
+                  "type": "image",
+                  "enabled": true,
+                  "url": "https://www.eoscafes.com.br/assets/eos_home-CYH1OXPV.jpeg",
+                  "mode": "fill"
+                },
+                {
+                  "type": "gradient",
+                  "gradientType": "linear",
+                  "enabled": true,
+                  "rotation": 270,
+                  "size": {
+                    "height": 1
+                  },
+                  "colors": [
+                    {
+                      "color": "#0e080400",
+                      "position": 0
+                    },
+                    {
+                      "color": "#0e080400",
+                      "position": 0.55
+                    },
+                    {
+                      "color": "#0e0804",
+                      "position": 1
+                    }
+                  ]
+                }
+              ],
+              "width": "fill_container",
+              "height": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "SRrTG",
+              "name": "Hero Text",
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "#0e0804",
+              "layout": "vertical",
+              "gap": 26,
+              "padding": [
+                0,
+                86
+              ],
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "dYZ1U",
+                  "name": "Tag",
+                  "fill": "#b89c72",
+                  "content": "CAFÉ ESPECIAL",
+                  "fontFamily": "Poppins",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 3
+                },
+                {
+                  "type": "frame",
+                  "id": "Zd4TK",
+                  "name": "Title",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "IkdCF",
+                      "name": "Title Line 1",
+                      "fill": "#f5f0e8",
+                      "content": "Desperte o melhor",
+                      "lineHeight": 1.15,
+                      "fontFamily": "Poppins",
+                      "fontSize": 52,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "FKa3b",
+                      "name": "Title Accent",
+                      "fill": "#b89c72",
+                      "content": "de cada manhã",
+                      "lineHeight": 1.15,
+                      "fontFamily": "Poppins",
+                      "fontSize": 52,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "O8Gxsa",
+                  "name": "Description",
+                  "fill": "#f5f0e88c",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Grãos selecionados das melhores origens do Brasil, torrados com precisão para entregar uma xícara excepcional em cada momento.",
+                  "lineHeight": 1.8,
+                  "fontFamily": "Poppins",
+                  "fontSize": 15,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "frame",
+                  "id": "KxkcZ",
+                  "name": "Button",
+                  "fill": "#b89c72",
+                  "cornerRadius": 4,
+                  "padding": [
+                    14,
+                    38
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "oSisD",
+                      "name": "Button Label",
+                      "fill": "#0e0804",
+                      "content": "VER PRODUTOS",
+                      "fontFamily": "Poppins",
+                      "fontSize": 13,
+                      "fontWeight": "700",
+                      "letterSpacing": 1.5
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "IXoKl",
+              "layoutPosition": "absolute",
+              "x": 0,
+              "y": 0,
+              "name": "Header",
+              "width": 1440,
+              "padding": [
+                26,
+                90
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "O54Kc",
+                  "name": "Logo",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://www.eoscafes.com.br/assets/EOS_Logo_Branco-D-Fes6j1.png",
+                    "mode": "fit"
+                  },
+                  "width": 200,
+                  "height": 60
+                },
+                {
+                  "type": "frame",
+                  "id": "rvPHA",
+                  "name": "Header Right",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vL0L1",
+                      "name": "Clube",
+                      "fill": "#ffffff",
+                      "content": "CLUBE DE ASSINATURAS",
+                      "fontFamily": "Poppins",
+                      "fontSize": 13,
+                      "fontWeight": "700",
+                      "letterSpacing": 0.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "gQYJZ",
+                      "name": "Sep",
+                      "fill": "#999999",
+                      "content": "|",
+                      "fontFamily": "Poppins",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "l5wen",
+                      "name": "Entrar",
+                      "fill": "#ffffff",
+                      "content": "ENTRE OU CADASTRE-SE",
+                      "fontFamily": "Poppins",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NGalY",
+                      "name": "Cart",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "B7U4o",
+                          "name": "Cart Icon",
+                          "width": 22,
+                          "height": 22,
+                          "icon": "shopping-bag",
+                          "library": "lucide",
+                          "fill": "#ffffff"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Qctj1",
+                          "name": "Total",
+                          "fill": "#ffffff",
+                          "content": "R$ 0.00",
+                          "fontFamily": "Poppins",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "i4txT",
+          "name": "InfoCarousel",
+          "width": "fill_container",
+          "fill": "#ffffff",
+          "gap": 40,
+          "padding": [
+            36,
+            90
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "A5lE7C",
+              "name": "Desconto para Assinantes",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "vbMJA",
+                  "name": "Icon",
+                  "width": 44,
+                  "height": 44,
+                  "icon": "credit-card",
+                  "library": "lucide",
+                  "fill": "#b89c72"
+                },
+                {
+                  "type": "frame",
+                  "id": "Z6tGOU",
+                  "name": "Text",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "FLnFY",
+                      "name": "Title",
+                      "fill": "#000000",
+                      "content": "Desconto para Assinantes",
+                      "fontFamily": "Poppins",
+                      "fontSize": 17,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "oB20I",
+                      "name": "Desc",
+                      "fill": "#555555",
+                      "content": "Ganhe 10% de desconto em sua assinatura",
+                      "fontFamily": "Poppins",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "wHHPY",
+              "name": "Pague como preferir!",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "qoBwR",
+                  "name": "Icon",
+                  "width": 44,
+                  "height": 44,
+                  "icon": "percent",
+                  "library": "lucide",
+                  "fill": "#b89c72"
+                },
+                {
+                  "type": "frame",
+                  "id": "GIn2v",
+                  "name": "Text",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qGa6k",
+                      "name": "Title",
+                      "fill": "#000000",
+                      "content": "Pague como preferir!",
+                      "fontFamily": "Poppins",
+                      "fontSize": 17,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Ywjoh",
+                      "name": "Desc",
+                      "fill": "#555555",
+                      "content": "Aceitamos todas as bandeiras",
+                      "fontFamily": "Poppins",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Xil92",
+              "name": "Frete Grátis para o Sudeste",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "PMhSb",
+                  "name": "Icon",
+                  "width": 44,
+                  "height": 44,
+                  "icon": "truck",
+                  "library": "lucide",
+                  "fill": "#b89c72"
+                },
+                {
+                  "type": "frame",
+                  "id": "siRUl",
+                  "name": "Text",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "XhfLU",
+                      "name": "Title",
+                      "fill": "#000000",
+                      "content": "Frete Grátis para o Sudeste",
+                      "fontFamily": "Poppins",
+                      "fontSize": 17,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vJNyr",
+                      "name": "Desc",
+                      "fill": "#555555",
+                      "content": "Pedidos acima de R$200,00",
+                      "fontFamily": "Poppins",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "zqrRh",
+          "name": "ContainerProducts",
+          "width": "fill_container",
+          "fill": "#ffffff",
+          "layout": "vertical",
+          "gap": 28,
+          "padding": [
+            56,
+            90
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "MOL5y",
+              "name": "Heading",
+              "fill": "#1a1a1a",
+              "content": "Cafés",
+              "fontFamily": "Poppins",
+              "fontSize": 32,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "buthY",
+              "name": "Filters",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "OwTIg",
+                  "name": "Filter Todos",
+                  "fill": "#1a1a1a",
+                  "cornerRadius": 999,
+                  "padding": [
+                    8,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "iM3UH",
+                      "name": "L",
+                      "fill": "#ffffff",
+                      "content": "Todos",
+                      "fontFamily": "Poppins",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "n5Xng",
+                  "name": "Filter Café 250g",
+                  "fill": "#ffffff",
+                  "cornerRadius": 999,
+                  "stroke": "#dddddd",
+                  "strokeWidth": 1,
+                  "padding": [
+                    8,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TRB4z",
+                      "name": "L",
+                      "fill": "#555555",
+                      "content": "Café 250g",
+                      "fontFamily": "Poppins",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Uatgl",
+                  "name": "Filter Café 1kg",
+                  "fill": "#ffffff",
+                  "cornerRadius": 999,
+                  "stroke": "#dddddd",
+                  "strokeWidth": 1,
+                  "padding": [
+                    8,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "t444tf",
+                      "name": "L",
+                      "fill": "#555555",
+                      "content": "Café 1kg",
+                      "fontFamily": "Poppins",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "g6DC1P",
+              "name": "Row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "id": "YV5IF",
+                  "type": "ref",
+                  "ref": "tJ4f1",
+                  "name": "Café Gourmet - 250g",
+                  "width": "fill_container",
+                  "descendants": {
+                    "jQbXO": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://www.eoscafes.com.br/media/produtos/CafeGourmetMoido250g.webp",
+                        "mode": "fill"
+                      }
+                    },
+                    "VAfmZ": {
+                      "content": "Café Gourmet - 250g"
+                    },
+                    "G2biP": {
+                      "content": "R$ 23.90"
+                    },
+                    "A4CG3": {
+                      "content": "Assinante R$ 21.51"
+                    }
+                  }
+                },
+                {
+                  "id": "s4CO3J",
+                  "type": "ref",
+                  "ref": "tJ4f1",
+                  "name": "Café Especial Moído - 250g",
+                  "width": "fill_container",
+                  "descendants": {
+                    "jQbXO": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://www.eoscafes.com.br/media/produtos/CafeEspecialMoido250g.webp",
+                        "mode": "fill"
+                      }
+                    },
+                    "VAfmZ": {
+                      "content": "Café Especial Moído - 250g"
+                    },
+                    "G2biP": {
+                      "content": "R$ 32.90"
+                    },
+                    "A4CG3": {
+                      "content": "Assinante R$ 29.61"
+                    }
+                  }
+                },
+                {
+                  "id": "bCVok",
+                  "type": "ref",
+                  "ref": "tJ4f1",
+                  "name": "Café Especial em Grãos - 250g",
+                  "width": "fill_container",
+                  "descendants": {
+                    "jQbXO": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://www.eoscafes.com.br/media/produtos/CafeEspecialGraos250g.webp",
+                        "mode": "fill"
+                      }
+                    },
+                    "VAfmZ": {
+                      "content": "Café Especial em Grãos - 250g"
+                    },
+                    "G2biP": {
+                      "content": "R$ 32.90"
+                    },
+                    "A4CG3": {
+                      "content": "Assinante R$ 29.61"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "aeWQZ",
+              "name": "Row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "id": "Dmwgf",
+                  "type": "ref",
+                  "ref": "tJ4f1",
+                  "name": "Café Gourmet Clássico - 1kg",
+                  "width": "fill_container",
+                  "descendants": {
+                    "jQbXO": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://www.eoscafes.com.br/media/produtos/CafeGourmetMoido1kg.webp",
+                        "mode": "fill"
+                      }
+                    },
+                    "VAfmZ": {
+                      "content": "Café Gourmet Clássico - 1kg"
+                    },
+                    "G2biP": {
+                      "content": "R$ 80.00"
+                    },
+                    "A4CG3": {
+                      "content": "Assinante R$ 72.00"
+                    }
+                  }
+                },
+                {
+                  "id": "SoXs6",
+                  "type": "ref",
+                  "ref": "tJ4f1",
+                  "name": "Café Gourmet Intenso - 1kg",
+                  "width": "fill_container",
+                  "descendants": {
+                    "jQbXO": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://www.eoscafes.com.br/media/produtos/CafeGoumetIntensoMoido1kg.webp",
+                        "mode": "fill"
+                      }
+                    },
+                    "VAfmZ": {
+                      "content": "Café Gourmet Intenso - 1kg"
+                    },
+                    "G2biP": {
+                      "content": "R$ 80.00"
+                    },
+                    "A4CG3": {
+                      "content": "Assinante R$ 72.00"
+                    }
+                  }
+                },
+                {
+                  "id": "uwBiZ",
+                  "type": "ref",
+                  "ref": "tJ4f1",
+                  "name": "Café Especial Moído - 1kg",
+                  "width": "fill_container",
+                  "descendants": {
+                    "jQbXO": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://www.eoscafes.com.br/media/produtos/CafeEspecialMoido1kg.webp",
+                        "mode": "fill"
+                      }
+                    },
+                    "VAfmZ": {
+                      "content": "Café Especial Moído - 1kg"
+                    },
+                    "G2biP": {
+                      "content": "R$ 110.00"
+                    },
+                    "A4CG3": {
+                      "content": "Assinante R$ 99.00"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zsQlZ",
+              "name": "Row",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "id": "CQFuW",
+                  "type": "ref",
+                  "ref": "tJ4f1",
+                  "name": "Café Especial em Grãos - 1kg",
+                  "width": "fill_container",
+                  "descendants": {
+                    "jQbXO": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://www.eoscafes.com.br/media/produtos/CafeEspecialGraos1kg.webp",
+                        "mode": "fill"
+                      }
+                    },
+                    "VAfmZ": {
+                      "content": "Café Especial em Grãos - 1kg"
+                    },
+                    "G2biP": {
+                      "content": "R$ 110.00"
+                    },
+                    "A4CG3": {
+                      "content": "Assinante R$ 99.00"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "qWnK4",
+                  "name": "Spacer",
+                  "width": "fill_container",
+                  "height": 1
+                },
+                {
+                  "type": "frame",
+                  "id": "i4Rnfj",
+                  "name": "Spacer",
+                  "width": "fill_container",
+                  "height": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "LnvuI",
+          "name": "FooterBanners",
+          "width": "fill_container",
+          "fill": "#ffffff",
+          "layout": "vertical",
+          "padding": [
+            20,
+            90
+          ],
+          "children": [
+            {
+              "type": "rectangle",
+              "cornerRadius": 8,
+              "id": "DtI6P",
+              "name": "Banner",
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://www.eoscafes.com.br/assets/cafesFooter-D5pVs5NC.webp",
+                "mode": "fill"
+              },
+              "width": "fill_container",
+              "height": 150
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FKTeF",
+          "name": "ImageComparison",
+          "width": "fill_container",
+          "fill": "#ffffff",
+          "layout": "vertical",
+          "padding": [
+            56,
+            90
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "Kk2QN",
+              "name": "Comparison",
+              "clip": true,
+              "width": 900,
+              "height": 480,
+              "cornerRadius": 12,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#00000038",
+                "offset": {
+                  "x": 0,
+                  "y": 20
+                },
+                "blur": 45
+              },
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Z8V1Y",
+                  "name": "Left",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://www.eoscafes.com.br/assets/cafe_alternativo-C5dQBKsh.jpeg",
+                    "mode": "fill"
+                  },
+                  "layout": "vertical",
+                  "padding": 22,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "yVSJT",
+                      "name": "Label L",
+                      "fill": "#ffffff",
+                      "content": "CAFÉ TRADICIONAL",
+                      "fontFamily": "Poppins",
+                      "fontSize": 22,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "D8Jg2H",
+                  "name": "Divider",
+                  "fill": "#ffffff",
+                  "width": 2,
+                  "height": "fill_container"
+                },
+                {
+                  "type": "frame",
+                  "id": "Ej6ve",
+                  "name": "Right",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://www.eoscafes.com.br/assets/cafe_eos-DKkoO-v-.jpeg",
+                    "mode": "fill"
+                  },
+                  "layout": "vertical",
+                  "padding": 22,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "esC7c",
+                      "name": "Label R",
+                      "fill": "#ffffff",
+                      "content": "CAFÉ EOS",
+                      "fontFamily": "Poppins",
+                      "fontSize": 22,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "q71Dxd",
+          "name": "Footer",
+          "reusable": true,
+          "width": "fill_container",
+          "fill": "#2a2420",
+          "layout": "vertical",
+          "gap": 34,
+          "padding": [
+            48,
+            90
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "dxrQj",
+              "name": "Newsletter Row",
+              "width": "fill_container",
+              "gap": 24,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "UQYqb",
+                  "name": "NL Left",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "ZVcQv",
+                      "name": "Mail",
+                      "width": 54,
+                      "height": 54,
+                      "icon": "mail",
+                      "library": "lucide",
+                      "fill": "#b89c72"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "p8TcPS",
+                      "name": "NL Text",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "deoWF",
+                          "name": "H",
+                          "fill": "#ffffff",
+                          "content": "Assinar newsletter",
+                          "fontFamily": "Poppins",
+                          "fontSize": 24,
+                          "fontWeight": "700"
+                        },
+                        {
+                          "type": "text",
+                          "id": "pEY5b",
+                          "name": "P",
+                          "fill": "#cccccc",
+                          "content": "Fique por dentro das novidades da Eos!",
+                          "fontFamily": "Poppins",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HZzRa",
+                  "name": "Input",
+                  "width": "fill_container",
+                  "fill": "#00000033",
+                  "cornerRadius": 6,
+                  "stroke": "#b89c72",
+                  "strokeWidth": 1,
+                  "padding": [
+                    14,
+                    18
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "JokbN",
+                      "name": "PH",
+                      "fill": "#aaaaaa",
+                      "content": "Seu email",
+                      "fontFamily": "Poppins",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "T5Mvto",
+                  "name": "Btn",
+                  "fill": "#b89c72",
+                  "cornerRadius": 6,
+                  "padding": [
+                    14,
+                    28
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "apXUV",
+                      "name": "L",
+                      "fill": "#2a2420",
+                      "content": "Inscrever-se",
+                      "fontFamily": "Poppins",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TEejy",
+              "name": "Footer Cols",
+              "width": "fill_container",
+              "gap": 40,
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "xZo7N",
+                  "name": "Social Media",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "f4IPi",
+                      "name": "H",
+                      "fill": "#ffffff",
+                      "content": "Social Media",
+                      "fontFamily": "Poppins",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "lISra",
+                      "name": "Icons",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "FRiMA",
+                          "name": "facebook",
+                          "width": 38,
+                          "height": 38,
+                          "cornerRadius": 6,
+                          "stroke": "#ffffff44",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "xsp2N",
+                              "name": "i",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "facebook",
+                              "library": "lucide",
+                              "fill": "#ffffff"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "jzpqX",
+                          "name": "instagram",
+                          "width": 38,
+                          "height": 38,
+                          "cornerRadius": 6,
+                          "stroke": "#ffffff44",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "EdVqG",
+                              "name": "i",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "instagram",
+                              "library": "lucide",
+                              "fill": "#ffffff"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "mnvoa",
+                          "name": "globe",
+                          "width": 38,
+                          "height": 38,
+                          "cornerRadius": 6,
+                          "stroke": "#ffffff44",
+                          "strokeWidth": 1,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon",
+                              "id": "SKWkY",
+                              "name": "i",
+                              "width": 16,
+                              "height": 16,
+                              "icon": "globe",
+                              "library": "lucide",
+                              "fill": "#ffffff"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "q7kUGo",
+                  "name": "Contato",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "SND35",
+                      "name": "H",
+                      "fill": "#ffffff",
+                      "content": "Contato",
+                      "fontFamily": "Poppins",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BsVDr",
+                      "name": "L",
+                      "fill": "#cccccc",
+                      "content": "Telefone: (34) 99799-2489",
+                      "fontFamily": "Poppins",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "YNWe5",
+                      "name": "L",
+                      "fill": "#cccccc",
+                      "content": "Email: atendimento@eoscafes.com.br",
+                      "fontFamily": "Poppins",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Q0qWfR",
+                  "name": "Segurança",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "CZoqk",
+                      "name": "H",
+                      "fill": "#ffffff",
+                      "content": "Segurança",
+                      "fontFamily": "Poppins",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "Sikbm",
+                      "name": "LetsEncrypt",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://www.eoscafes.com.br/assets/lets_encrypt-QlsnIAhP.webp",
+                        "mode": "fit"
+                      },
+                      "width": 120,
+                      "height": 64
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "xcZvQ",
+                  "name": "Pagamento",
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "q8vY7j",
+                      "name": "H",
+                      "fill": "#ffffff",
+                      "content": "Métodos de pagamento",
+                      "fontFamily": "Poppins",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "C0J1G",
+                      "name": "Pay",
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://www.eoscafes.com.br/assets/Formasdepagamento-D5995SRH.webp",
+                        "mode": "fit"
+                      },
+                      "width": 200,
+                      "height": 70
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "bNDwL",
+              "name": "Divider",
+              "fill": "#ffffff22",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "ptZHQ",
+              "name": "Footer Bottom",
+              "width": "fill_container",
+              "gap": 18,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "tLkGy",
+                  "name": "Logo",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://www.eoscafes.com.br/assets/EOS_Logo_Branco-D-Fes6j1.png",
+                    "mode": "fit"
+                  },
+                  "width": 92,
+                  "height": 32
+                },
+                {
+                  "type": "frame",
+                  "id": "XaUTx",
+                  "name": "Company",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 3,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fkvRz",
+                      "name": "CNPJ",
+                      "fill": "#cccccc",
+                      "content": "CNPJ: 47.232.422/0001-56",
+                      "fontFamily": "Poppins",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "R8NbrL",
+                      "name": "Addr",
+                      "fill": "#cccccc",
+                      "content": "R. Felisberto Carrejo, 1798 - Sala 6 - Patrimônio, Uberlândia - MG, 38411-036",
+                      "fontFamily": "Poppins",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "tJ4f1",
+      "x": 0,
+      "y": -600,
+      "name": "ProductCard",
+      "reusable": true,
+      "width": 340,
+      "fill": "#ffffff",
+      "layout": "vertical",
+      "gap": 10,
+      "padding": 12,
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "rectangle",
+          "cornerRadius": 6,
+          "id": "jQbXO",
+          "name": "Image",
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "https://www.eoscafes.com.br/media/produtos/CafeEspecialGraos250g.webp",
+            "mode": "fill"
+          },
+          "width": "fill_container",
+          "height": 300
+        },
+        {
+          "type": "text",
+          "id": "VAfmZ",
+          "name": "Title",
+          "fill": "#2b2b2b",
+          "textGrowth": "fixed-width",
+          "width": "fill_container",
+          "content": "Café Gourmet - 250g",
+          "textAlign": "center",
+          "fontFamily": "Poppins",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "CZ1yP",
+          "name": "Stars",
+          "gap": 2,
+          "children": [
+            {
+              "type": "icon",
+              "id": "P7ZPV",
+              "name": "Star",
+              "width": 14,
+              "height": 14,
+              "icon": "star",
+              "library": "lucide",
+              "fill": "#b89c72"
+            },
+            {
+              "type": "icon",
+              "id": "i7K9U",
+              "name": "Star",
+              "width": 14,
+              "height": 14,
+              "icon": "star",
+              "library": "lucide",
+              "fill": "#b89c72"
+            },
+            {
+              "type": "icon",
+              "id": "S3pcp",
+              "name": "Star",
+              "width": 14,
+              "height": 14,
+              "icon": "star",
+              "library": "lucide",
+              "fill": "#b89c72"
+            },
+            {
+              "type": "icon",
+              "id": "OPTXm",
+              "name": "Star",
+              "width": 14,
+              "height": 14,
+              "icon": "star",
+              "library": "lucide",
+              "fill": "#b89c72"
+            },
+            {
+              "type": "icon",
+              "id": "a1S8h",
+              "name": "Star",
+              "width": 14,
+              "height": 14,
+              "icon": "star",
+              "library": "lucide",
+              "fill": "#b89c72"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "G2biP",
+          "name": "Price",
+          "fill": "#1a1a1a",
+          "content": "R$ 23.90",
+          "fontFamily": "Poppins",
+          "fontSize": 17,
+          "fontWeight": "700"
+        },
+        {
+          "type": "frame",
+          "id": "g1GWd",
+          "name": "Subscriber",
+          "fill": "#b89c72",
+          "cornerRadius": 4,
+          "padding": [
+            5,
+            12
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "A4CG3",
+              "name": "SubText",
+              "fill": "#ffffff",
+              "content": "Assinante R$ 21.51",
+              "fontFamily": "Poppins",
+              "fontSize": 12,
+              "fontWeight": "600"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "EgDAt",
+      "x": 0,
+      "y": -830,
+      "name": "HeaderLight",
+      "reusable": true,
+      "width": 1440,
+      "fill": "#f4f4f4",
+      "stroke": "#e0e0e0",
+      "strokeWidth": {
+        "bottom": 1
+      },
+      "padding": [
+        24,
+        90
+      ],
+      "justifyContent": "space_between",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "gijhJ",
+          "name": "Logo",
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "https://www.eoscafes.com.br/assets/logo_eos_semfundo-COeQ9UbX.png",
+            "mode": "fit"
+          },
+          "width": 190,
+          "height": 56
+        },
+        {
+          "type": "frame",
+          "id": "NH0dN",
+          "name": "Header Right",
+          "gap": 16,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "LtDlI",
+              "name": "Clube",
+              "fill": "#1a1a1a",
+              "content": "CLUBE DE ASSINATURAS",
+              "fontFamily": "Poppins",
+              "fontSize": 13,
+              "fontWeight": "700",
+              "letterSpacing": 0.5
+            },
+            {
+              "type": "text",
+              "id": "v3hea",
+              "name": "Sep",
+              "fill": "#999999",
+              "content": "|",
+              "fontFamily": "Poppins",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "z5hGe9",
+              "name": "Entrar",
+              "fill": "#1a1a1a",
+              "content": "ENTRE OU CADASTRE-SE",
+              "fontFamily": "Poppins",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "tYewM",
+              "name": "Cart",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "fhk2f",
+                  "name": "Cart Icon",
+                  "width": 22,
+                  "height": 22,
+                  "icon": "shopping-bag",
+                  "library": "lucide",
+                  "fill": "#1a1a1a"
+                },
+                {
+                  "type": "text",
+                  "id": "YkoTj",
+                  "name": "Total",
+                  "fill": "#1a1a1a",
+                  "content": "R$ 0.00",
+                  "fontFamily": "Poppins",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "K4xKmf",
+      "x": 1590,
+      "y": -830,
+      "name": "Product Page",
+      "clip": true,
+      "width": 1440,
+      "fill": "#ffffff",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "cVZ9u",
+          "type": "ref",
+          "ref": "EgDAt",
+          "name": "Header",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "NLOR6",
+          "name": "Product Main",
+          "width": "fill_container",
+          "fill": "#ffffff",
+          "gap": 60,
+          "padding": [
+            60,
+            90
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "a2WnBP",
+              "name": "Gallery",
+              "width": "fill_container",
+              "layout": "vertical",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "cornerRadius": 4,
+                  "id": "p8OOCE",
+                  "name": "Product Image",
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://www.eoscafes.com.br/assets/eos_home-CYH1OXPV.jpeg",
+                    "mode": "fit"
+                  },
+                  "width": 420,
+                  "height": 560,
+                  "stroke": "#eeeeee",
+                  "strokeWidth": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "jS610",
+              "name": "Product Info",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 18,
+              "padding": [
+                30,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Z8NPO",
+                  "name": "Title",
+                  "fill": "#1a1a1a",
+                  "content": "Café Gourmet - 250g",
+                  "fontFamily": "Poppins",
+                  "fontSize": 26,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "frame",
+                  "id": "EFFlJ",
+                  "name": "Rating",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LKRGz",
+                      "name": "Count",
+                      "fill": "#1a1a1a",
+                      "content": "0 avaliação",
+                      "fontFamily": "Poppins",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zBQiL",
+                      "name": "Stars",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "gZKic",
+                          "name": "Star",
+                          "width": 14,
+                          "height": 14,
+                          "icon": "star",
+                          "library": "lucide",
+                          "fill": "#b89c72"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "D0eeN",
+                          "name": "Star",
+                          "width": 14,
+                          "height": 14,
+                          "icon": "star",
+                          "library": "lucide",
+                          "fill": "#b89c72"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "HDBBJ",
+                          "name": "Star",
+                          "width": 14,
+                          "height": 14,
+                          "icon": "star",
+                          "library": "lucide",
+                          "fill": "#b89c72"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "elGPi",
+                          "name": "Star",
+                          "width": 14,
+                          "height": 14,
+                          "icon": "star",
+                          "library": "lucide",
+                          "fill": "#b89c72"
+                        },
+                        {
+                          "type": "icon",
+                          "id": "K3b4pE",
+                          "name": "Star",
+                          "width": 14,
+                          "height": 14,
+                          "icon": "star",
+                          "library": "lucide",
+                          "fill": "#b89c72"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "wwmop",
+                  "name": "Price",
+                  "fill": "#1a1a1a",
+                  "content": "R$ 23.90",
+                  "fontFamily": "Poppins",
+                  "fontSize": 26,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "Sm4OM",
+                  "name": "SubPrice",
+                  "fill": "#777777",
+                  "content": "Preço pra Assinante: R$21.51 (?)",
+                  "fontFamily": "Poppins",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "k2BvK5",
+                  "name": "Qty",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "XpVBT",
+                      "name": "Q",
+                      "width": 54,
+                      "height": 44,
+                      "stroke": "#dddddd",
+                      "strokeWidth": 1,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KSzhq",
+                          "name": "L",
+                          "fill": "#333333",
+                          "content": "–",
+                          "fontFamily": "Poppins",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "D2DWP1",
+                      "name": "Q",
+                      "width": 54,
+                      "height": 44,
+                      "stroke": "#dddddd",
+                      "strokeWidth": 1,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RJi3R",
+                          "name": "L",
+                          "fill": "#333333",
+                          "content": "1",
+                          "fontFamily": "Poppins",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "DFwLz",
+                      "name": "Q",
+                      "width": 54,
+                      "height": 44,
+                      "stroke": "#dddddd",
+                      "strokeWidth": 1,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "BUn9q",
+                          "name": "L",
+                          "fill": "#333333",
+                          "content": "+",
+                          "fontFamily": "Poppins",
+                          "fontSize": 16,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mEoav",
+                  "name": "Add Cart",
+                  "width": 320,
+                  "fill": "#1a1a1a",
+                  "cornerRadius": 4,
+                  "gap": 10,
+                  "padding": [
+                    14,
+                    20
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "JFr1q",
+                      "name": "i",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "shopping-bag",
+                      "library": "lucide",
+                      "fill": "#ffffff"
+                    },
+                    {
+                      "type": "text",
+                      "id": "k7mbp7",
+                      "name": "L",
+                      "fill": "#ffffff",
+                      "content": "Adicionar ao Carrinho",
+                      "fontFamily": "Poppins",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "a6Uz1v",
+                  "name": "Assinar",
+                  "width": 320,
+                  "fill": "#ffffff",
+                  "cornerRadius": 4,
+                  "stroke": "#b89c72",
+                  "strokeWidth": 1,
+                  "gap": 10,
+                  "padding": [
+                    14,
+                    20
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "rrFB0",
+                      "name": "i",
+                      "width": 18,
+                      "height": 18,
+                      "icon": "repeat",
+                      "library": "lucide",
+                      "fill": "#b89c72"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TpIM0",
+                      "name": "L",
+                      "fill": "#b89c72",
+                      "content": "Assinar Produto",
+                      "fontFamily": "Poppins",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "wRsKW",
+          "name": "Tabs Section",
+          "width": "fill_container",
+          "fill": "#ffffff",
+          "layout": "vertical",
+          "gap": 22,
+          "padding": [
+            8,
+            90
+          ],
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "v1sy5N",
+              "name": "Top Line",
+              "fill": "#e8dcc8",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "xJNVT",
+              "name": "Tabs",
+              "gap": 30,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Zb0gH",
+                  "name": "Tab Desc",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "LN8HK",
+                      "name": "L",
+                      "fill": "#1a1a1a",
+                      "content": "Descrição",
+                      "fontFamily": "Poppins",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "xdUY1",
+                      "name": "Underline",
+                      "fill": "#1a1a1a",
+                      "width": 88,
+                      "height": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "XZWeT",
+                  "name": "Tab Aval",
+                  "fill": "#777777",
+                  "content": "Avaliações",
+                  "fontFamily": "Poppins",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WRYc5",
+              "name": "Description",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": [
+                8,
+                0
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "j6AjYk",
+                  "name": "L",
+                  "fill": "#555555",
+                  "content": "Pontuação:",
+                  "fontFamily": "Poppins",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "Q0hqd",
+                  "name": "L",
+                  "fill": "#555555",
+                  "content": "Origem:",
+                  "fontFamily": "Poppins",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "r1SDrL",
+                  "name": "L",
+                  "fill": "#555555",
+                  "content": "Tipo:",
+                  "fontFamily": "Poppins",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "uCRYG",
+                  "name": "L",
+                  "fill": "#555555",
+                  "content": "Variedade:",
+                  "fontFamily": "Poppins",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "QfmKQ",
+                  "name": "L",
+                  "fill": "#555555",
+                  "content": "Notas Sensoriais:",
+                  "fontFamily": "Poppins",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "s7ssSG",
+                  "name": "L",
+                  "fill": "#555555",
+                  "content": "Variedade:",
+                  "fontFamily": "Poppins",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "p469Qh",
+          "name": "Related",
+          "width": "fill_container",
+          "fill": "#ffffff",
+          "layout": "vertical",
+          "gap": 18,
+          "padding": [
+            40,
+            90
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "o7PE5",
+              "name": "Rel Head",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "wcK1c",
+                  "name": "H",
+                  "fill": "#1a1a1a",
+                  "content": "PRODUTOS RELACIONADOS",
+                  "fontFamily": "Poppins",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "fityv",
+                  "name": "U",
+                  "fill": "#b89c72",
+                  "width": 60,
+                  "height": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "YKEbe",
+              "name": "Rel Row",
+              "gap": 24,
+              "children": [
+                {
+                  "id": "wQ9l7",
+                  "type": "ref",
+                  "ref": "tJ4f1",
+                  "name": "Café Especial Moído - 250g",
+                  "width": 300,
+                  "descendants": {
+                    "jQbXO": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://www.eoscafes.com.br/media/produtos/CafeEspecialMoido250g.webp",
+                        "mode": "fill"
+                      }
+                    },
+                    "VAfmZ": {
+                      "content": "Café Especial Moído - 250g"
+                    },
+                    "G2biP": {
+                      "content": "R$ 32.90"
+                    },
+                    "A4CG3": {
+                      "content": "Assinante R$ 29.61"
+                    }
+                  }
+                },
+                {
+                  "id": "qUe3B",
+                  "type": "ref",
+                  "ref": "tJ4f1",
+                  "name": "Café Especial em Grãos - 250g",
+                  "width": 300,
+                  "descendants": {
+                    "jQbXO": {
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://www.eoscafes.com.br/media/produtos/CafeEspecialGraos250g.webp",
+                        "mode": "fill"
+                      }
+                    },
+                    "VAfmZ": {
+                      "content": "Café Especial em Grãos - 250g"
+                    },
+                    "G2biP": {
+                      "content": "R$ 32.90"
+                    },
+                    "A4CG3": {
+                      "content": "Assinante R$ 29.61"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st7Ms",
+          "type": "ref",
+          "ref": "q71Dxd",
+          "name": "Footer",
+          "width": "fill_container"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "KHuyT",
+      "x": 3180,
+      "y": -830,
+      "name": "Produto - Aba Avaliações",
+      "clip": true,
+      "width": 1440,
+      "fill": "#ffffff",
+      "layout": "vertical",
+      "gap": 24,
+      "padding": [
+        40,
+        90
+      ],
+      "children": [
+        {
+          "type": "rectangle",
+          "id": "x6TL10",
+          "name": "Top Line",
+          "fill": "#e8dcc8",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "xqUbZ",
+          "name": "Tabs",
+          "gap": 30,
+          "children": [
+            {
+              "type": "text",
+              "id": "xndSc",
+              "name": "Tab Desc",
+              "fill": "#777777",
+              "content": "Descrição",
+              "fontFamily": "Poppins",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "cC8ZG",
+              "name": "Tab Aval",
+              "layout": "vertical",
+              "gap": 6,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Sg7cF",
+                  "name": "L",
+                  "fill": "#1a1a1a",
+                  "content": "Avaliações",
+                  "fontFamily": "Poppins",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "rectangle",
+                  "id": "j8hMxN",
+                  "name": "U",
+                  "fill": "#1a1a1a",
+                  "width": 90,
+                  "height": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "bi74L",
+          "name": "Aval Body",
+          "width": "fill_container",
+          "gap": 48,
+          "padding": [
+            16,
+            0
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "aEEmF",
+              "name": "Empty",
+              "fill": "#555555",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "0 Avaliações de Café Gourmet",
+              "fontFamily": "Poppins",
+              "fontSize": 15,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "EbrAx",
+              "name": "Write Review",
+              "width": 460,
+              "fill": "#9e9e9e",
+              "layout": "vertical",
+              "gap": 18,
+              "padding": 28,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "hdmjQ",
+                  "name": "H",
+                  "fill": "#2b2b2b",
+                  "content": "ESCREVA SUA AVALIAÇÃO",
+                  "fontFamily": "Poppins",
+                  "fontSize": 15,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.5
+                },
+                {
+                  "type": "frame",
+                  "id": "liICU",
+                  "name": "Stars",
+                  "gap": 4,
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "h3ID2",
+                      "name": "Star",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "star",
+                      "library": "lucide",
+                      "fill": "#e0e0e0"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "O2czB",
+                      "name": "Star",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "star",
+                      "library": "lucide",
+                      "fill": "#e0e0e0"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "R7D6na",
+                      "name": "Star",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "star",
+                      "library": "lucide",
+                      "fill": "#e0e0e0"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "ELMSf",
+                      "name": "Star",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "star",
+                      "library": "lucide",
+                      "fill": "#e0e0e0"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "EMU3p",
+                      "name": "Star",
+                      "width": 20,
+                      "height": 20,
+                      "icon": "star",
+                      "library": "lucide",
+                      "fill": "#e0e0e0"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "mR1vM",
+                  "name": "Hint",
+                  "fill": "#f0f0f0",
+                  "content": "Faça login para comentar",
+                  "fontFamily": "Poppins",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "P2ipp",
+                  "name": "Gap",
+                  "width": 1,
+                  "height": 30
+                },
+                {
+                  "type": "frame",
+                  "id": "ovF2M",
+                  "name": "Login Btn",
+                  "width": "fill_container",
+                  "fill": "#1a1a1a",
+                  "padding": [
+                    14,
+                    20
+                  ],
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ednCJ",
+                      "name": "L",
+                      "fill": "#ffffff",
+                      "content": "FAÇA LOGIN PARA COMENTAR",
+                      "fontFamily": "Poppins",
+                      "fontSize": 14,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NRXiZ",
+                  "name": "Send Btn",
+                  "width": "fill_container",
+                  "fill": "#666666",
+                  "padding": [
+                    14,
+                    20
+                  ],
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "DQ19s",
+                      "name": "L",
+                      "fill": "#ffffff",
+                      "content": "ENVIAR AVALIAÇÃO",
+                      "fontFamily": "Poppins",
+                      "fontSize": 14,
+                      "fontWeight": "700"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "roscb",
+      "x": 4770,
+      "y": -830,
+      "name": "Clube Page",
+      "clip": true,
+      "width": 1440,
+      "fill": "#eef1f4",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "gdOzk",
+          "type": "ref",
+          "ref": "EgDAt",
+          "name": "Header",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "Eo1s2",
+          "name": "Title Wrap",
+          "width": "fill_container",
+          "layout": "vertical",
+          "padding": [
+            54,
+            90
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "j5uH28",
+              "name": "H",
+              "fill": "#1a1a1a",
+              "content": "ENTENDA COMO FUNCIONA",
+              "fontFamily": "Poppins",
+              "fontSize": 30,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "R25aOJ",
+          "name": "Steps",
+          "width": "fill_container",
+          "gap": 28,
+          "padding": [
+            0,
+            90
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "HsLeJ",
+              "name": "Monte seu Kit!",
+              "width": "fill_container",
+              "fill": "#ffffff",
+              "cornerRadius": 12,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#00000014",
+                "offset": {
+                  "x": 0,
+                  "y": 8
+                },
+                "blur": 24
+              },
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 36,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "DnWRJ",
+                  "name": "Icon Circle",
+                  "width": 64,
+                  "height": 64,
+                  "fill": "#b89c72",
+                  "cornerRadius": 999,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "AjrC1",
+                      "name": "i",
+                      "width": 28,
+                      "height": 28,
+                      "icon": "circle-check",
+                      "library": "lucide",
+                      "fill": "#ffffff"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "i3udyI",
+                  "name": "T",
+                  "fill": "#1a1a1a",
+                  "content": "Monte seu Kit!",
+                  "fontFamily": "Poppins",
+                  "fontSize": 18,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "qPkZE",
+                  "name": "D",
+                  "fill": "#777777",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Escolha os produtos que quer na sua assinatura com até 10% de desconto.",
+                  "lineHeight": 1.6,
+                  "textAlign": "center",
+                  "fontFamily": "Poppins",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "E8xuJ3",
+              "name": "Separamos seus produtos",
+              "width": "fill_container",
+              "fill": "#ffffff",
+              "cornerRadius": 12,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#00000014",
+                "offset": {
+                  "x": 0,
+                  "y": 8
+                },
+                "blur": 24
+              },
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 36,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "c0ETYP",
+                  "name": "Icon Circle",
+                  "width": 64,
+                  "height": 64,
+                  "fill": "#b89c72",
+                  "cornerRadius": 999,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "vEdFX",
+                      "name": "i",
+                      "width": 28,
+                      "height": 28,
+                      "icon": "gift",
+                      "library": "lucide",
+                      "fill": "#ffffff"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "AjixB",
+                  "name": "T",
+                  "fill": "#1a1a1a",
+                  "content": "Separamos seus produtos",
+                  "fontFamily": "Poppins",
+                  "fontSize": 18,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "y2Zo7g",
+                  "name": "D",
+                  "fill": "#777777",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Preparamos seu pedido com todo cuidado para chegar fresquinho.",
+                  "lineHeight": 1.6,
+                  "textAlign": "center",
+                  "fontFamily": "Poppins",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "YrPEA",
+              "name": "Receba em casa",
+              "width": "fill_container",
+              "fill": "#ffffff",
+              "cornerRadius": 12,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#00000014",
+                "offset": {
+                  "x": 0,
+                  "y": 8
+                },
+                "blur": 24
+              },
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 36,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "B7aaR",
+                  "name": "Icon Circle",
+                  "width": 64,
+                  "height": 64,
+                  "fill": "#b89c72",
+                  "cornerRadius": 999,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "AHH51",
+                      "name": "i",
+                      "width": 28,
+                      "height": 28,
+                      "icon": "truck",
+                      "library": "lucide",
+                      "fill": "#ffffff"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "tHeAE",
+                  "name": "T",
+                  "fill": "#1a1a1a",
+                  "content": "Receba em casa",
+                  "fontFamily": "Poppins",
+                  "fontSize": 18,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "D0r8n",
+                  "name": "D",
+                  "fill": "#777777",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Aproveite o seu café EOS no conforto da sua casa, todo mês.",
+                  "lineHeight": 1.6,
+                  "textAlign": "center",
+                  "fontFamily": "Poppins",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "qamMo",
+          "name": "Sub Wrap",
+          "width": "fill_container",
+          "fill": "#eef1f4",
+          "layout": "vertical",
+          "padding": [
+            16,
+            90,
+            64,
+            90
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "aTNkN",
+              "name": "Panel",
+              "width": "fill_container",
+              "fill": "#ffffff",
+              "cornerRadius": 16,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#00000010",
+                "offset": {
+                  "x": 0,
+                  "y": 10
+                },
+                "blur": 30
+              },
+              "layout": "vertical",
+              "gap": 24,
+              "padding": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "F5RPL",
+                  "name": "Panel Top",
+                  "width": "fill_container",
+                  "justifyContent": "space_between",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "N1A5B",
+                      "name": "Assinar Pill",
+                      "fill": "#b89c72",
+                      "cornerRadius": 6,
+                      "padding": [
+                        8,
+                        20
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KqE9r",
+                          "name": "L",
+                          "fill": "#ffffff",
+                          "content": "Assinar",
+                          "fontFamily": "Poppins",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Y80CYD",
+                      "name": "Box",
+                      "fill": "#1a1a1a",
+                      "content": "SUA CAIXA: 0",
+                      "fontFamily": "Poppins",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zcfHU",
+                  "name": "Plan Title",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "pIxpN",
+                      "name": "T",
+                      "fill": "#1a1a1a",
+                      "content": "Plano Personalizado",
+                      "fontFamily": "Poppins",
+                      "fontSize": 18,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DIWbW",
+                      "name": "S",
+                      "fill": "#777777",
+                      "content": "Escolha seus Produtos",
+                      "fontFamily": "Poppins",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "x6tb7",
+                  "name": "Row",
+                  "width": "fill_container",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "or4L6",
+                      "name": "Café Gourmet Clássico - 1kg",
+                      "width": "fill_container",
+                      "fill": "#ffffff",
+                      "cornerRadius": 8,
+                      "stroke": "#eeeeee",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 4,
+                          "id": "j7ZWDE",
+                          "name": "Img",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://www.eoscafes.com.br/media/produtos/CafeGourmetMoido1kg.webp",
+                            "mode": "fit"
+                          },
+                          "width": "fill_container",
+                          "height": 170
+                        },
+                        {
+                          "type": "text",
+                          "id": "tTkMQ",
+                          "name": "Name",
+                          "fill": "#2b2b2b",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Café Gourmet Clássico - 1kg",
+                          "textAlign": "center",
+                          "fontFamily": "Poppins",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "SQikX",
+                          "name": "Qty",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "HJppB",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "TAvvv",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "–",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "RkgwE",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Ik1Hf",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "1",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "fTCp7",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "H7zN8",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "+",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "dVlIG",
+                          "name": "Add",
+                          "width": "fill_container",
+                          "fill": "#b89c72",
+                          "cornerRadius": 6,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Bma96",
+                              "name": "L",
+                              "fill": "#ffffff",
+                              "content": "Adicionar",
+                              "fontFamily": "Poppins",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LWkKF",
+                      "name": "Café Gourmet Intenso - 1kg",
+                      "width": "fill_container",
+                      "fill": "#ffffff",
+                      "cornerRadius": 8,
+                      "stroke": "#eeeeee",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 4,
+                          "id": "Cm3cm",
+                          "name": "Img",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://www.eoscafes.com.br/media/produtos/CafeGoumetIntensoMoido1kg.webp",
+                            "mode": "fit"
+                          },
+                          "width": "fill_container",
+                          "height": 170
+                        },
+                        {
+                          "type": "text",
+                          "id": "TywgB",
+                          "name": "Name",
+                          "fill": "#2b2b2b",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Café Gourmet Intenso - 1kg",
+                          "textAlign": "center",
+                          "fontFamily": "Poppins",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "DcqOE",
+                          "name": "Qty",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "mjKZo",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "O04Y3",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "–",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "NZSvU",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "h9TGIe",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "1",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "o166At",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "q1vmC",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "+",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "mF2Lo",
+                          "name": "Add",
+                          "width": "fill_container",
+                          "fill": "#b89c72",
+                          "cornerRadius": 6,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "pFicf",
+                              "name": "L",
+                              "fill": "#ffffff",
+                              "content": "Adicionar",
+                              "fontFamily": "Poppins",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xmK7q",
+                      "name": "Café Especial Moído - 1kg",
+                      "width": "fill_container",
+                      "fill": "#ffffff",
+                      "cornerRadius": 8,
+                      "stroke": "#eeeeee",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 4,
+                          "id": "o8ezhp",
+                          "name": "Img",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://www.eoscafes.com.br/media/produtos/CafeEspecialMoido1kg.webp",
+                            "mode": "fit"
+                          },
+                          "width": "fill_container",
+                          "height": 170
+                        },
+                        {
+                          "type": "text",
+                          "id": "GVC8v",
+                          "name": "Name",
+                          "fill": "#2b2b2b",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Café Especial Moído - 1kg",
+                          "textAlign": "center",
+                          "fontFamily": "Poppins",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qwXmS",
+                          "name": "Qty",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "TpqF3",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "bnyIM",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "–",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "zfDez",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "u0MbdT",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "1",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "kG2Xs",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Kwtyz",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "+",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "KjSIJ",
+                          "name": "Add",
+                          "width": "fill_container",
+                          "fill": "#b89c72",
+                          "cornerRadius": 6,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Djiqk",
+                              "name": "L",
+                              "fill": "#ffffff",
+                              "content": "Adicionar",
+                              "fontFamily": "Poppins",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "a4XStc",
+                      "name": "Café Especial em Grãos - 1kg",
+                      "width": "fill_container",
+                      "fill": "#ffffff",
+                      "cornerRadius": 8,
+                      "stroke": "#eeeeee",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 4,
+                          "id": "W4poNT",
+                          "name": "Img",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://www.eoscafes.com.br/media/produtos/CafeEspecialGraos1kg.webp",
+                            "mode": "fit"
+                          },
+                          "width": "fill_container",
+                          "height": 170
+                        },
+                        {
+                          "type": "text",
+                          "id": "O3FFX",
+                          "name": "Name",
+                          "fill": "#2b2b2b",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Café Especial em Grãos - 1kg",
+                          "textAlign": "center",
+                          "fontFamily": "Poppins",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "RVRld",
+                          "name": "Qty",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "H8V8P",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "L38Wq",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "–",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Iiwi4",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "hs7oc",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "1",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Ll70h",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "SUC3Q",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "+",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "VcPP5",
+                          "name": "Add",
+                          "width": "fill_container",
+                          "fill": "#b89c72",
+                          "cornerRadius": 6,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "sYAhK",
+                              "name": "L",
+                              "fill": "#ffffff",
+                              "content": "Adicionar",
+                              "fontFamily": "Poppins",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mBboq",
+                  "name": "Row",
+                  "width": "fill_container",
+                  "gap": 18,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "pf25q",
+                      "name": "Café Gourmet - 250g",
+                      "width": "fill_container",
+                      "fill": "#ffffff",
+                      "cornerRadius": 8,
+                      "stroke": "#eeeeee",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 4,
+                          "id": "EkZsJ",
+                          "name": "Img",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://www.eoscafes.com.br/media/produtos/CafeGourmetMoido250g.webp",
+                            "mode": "fit"
+                          },
+                          "width": "fill_container",
+                          "height": 170
+                        },
+                        {
+                          "type": "text",
+                          "id": "Y4nS7K",
+                          "name": "Name",
+                          "fill": "#2b2b2b",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Café Gourmet - 250g",
+                          "textAlign": "center",
+                          "fontFamily": "Poppins",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "mCo4c",
+                          "name": "Qty",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "UT31O",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "yzANI",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "–",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "djGCL",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "xWZ8T",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "1",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "xc5ZT",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Cyg24",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "+",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "QBNEv",
+                          "name": "Add",
+                          "width": "fill_container",
+                          "fill": "#b89c72",
+                          "cornerRadius": 6,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "IDm4l",
+                              "name": "L",
+                              "fill": "#ffffff",
+                              "content": "Adicionar",
+                              "fontFamily": "Poppins",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "L8vb3z",
+                      "name": "Café Especial Moído - 250g",
+                      "width": "fill_container",
+                      "fill": "#ffffff",
+                      "cornerRadius": 8,
+                      "stroke": "#eeeeee",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 4,
+                          "id": "Q2UgEL",
+                          "name": "Img",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://www.eoscafes.com.br/media/produtos/CafeEspecialMoido250g.webp",
+                            "mode": "fit"
+                          },
+                          "width": "fill_container",
+                          "height": 170
+                        },
+                        {
+                          "type": "text",
+                          "id": "F128Me",
+                          "name": "Name",
+                          "fill": "#2b2b2b",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Café Especial Moído - 250g",
+                          "textAlign": "center",
+                          "fontFamily": "Poppins",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xMbLK",
+                          "name": "Qty",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "bAnz4",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "N3dQNz",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "–",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "zTyP6",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "WOnzB",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "1",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "vBbH9",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "b36fV",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "+",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "o8NAcM",
+                          "name": "Add",
+                          "width": "fill_container",
+                          "fill": "#b89c72",
+                          "cornerRadius": 6,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "h313y",
+                              "name": "L",
+                              "fill": "#ffffff",
+                              "content": "Adicionar",
+                              "fontFamily": "Poppins",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PUWlu",
+                      "name": "Café Especial em Grãos - 250g",
+                      "width": "fill_container",
+                      "fill": "#ffffff",
+                      "cornerRadius": 8,
+                      "stroke": "#eeeeee",
+                      "strokeWidth": 1,
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": 14,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 4,
+                          "id": "QFGGn",
+                          "name": "Img",
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://www.eoscafes.com.br/media/produtos/CafeEspecialGraos250g.webp",
+                            "mode": "fit"
+                          },
+                          "width": "fill_container",
+                          "height": 170
+                        },
+                        {
+                          "type": "text",
+                          "id": "GyeE7",
+                          "name": "Name",
+                          "fill": "#2b2b2b",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Café Especial em Grãos - 250g",
+                          "textAlign": "center",
+                          "fontFamily": "Poppins",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "yYrYk",
+                          "name": "Qty",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Zf8et",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "N0wQ5",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "–",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "gG7lh",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Q2a4s",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "1",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "S4qOVx",
+                              "name": "Q",
+                              "width": 40,
+                              "height": 34,
+                              "stroke": "#dddddd",
+                              "strokeWidth": 1,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "IjJ2m",
+                                  "name": "L",
+                                  "fill": "#333333",
+                                  "content": "+",
+                                  "fontFamily": "Poppins",
+                                  "fontSize": 15,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "m5pFF",
+                          "name": "Add",
+                          "width": "fill_container",
+                          "fill": "#b89c72",
+                          "cornerRadius": 6,
+                          "padding": [
+                            10,
+                            12
+                          ],
+                          "justifyContent": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "P3DNZ2",
+                              "name": "L",
+                              "fill": "#ffffff",
+                              "content": "Adicionar",
+                              "fontFamily": "Poppins",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "f7rJc7",
+                      "name": "Spacer",
+                      "width": "fill_container",
+                      "height": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "C8lKjV",
+          "type": "ref",
+          "ref": "q71Dxd",
+          "name": "Footer",
+          "width": "fill_container"
+        }
+      ]
+    }
+  ]
+}
